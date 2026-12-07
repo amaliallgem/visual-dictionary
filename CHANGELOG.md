@@ -2,6 +2,10 @@
 
 Newest entries first.
 
+## 2026-12-07 · main
+Added Rio Urucu (onshore oil and gas field) from approved submission #3, committed automatically by the approval workflow.
+- Files: `data/catalog.csv`, `CHANGELOG.md`
+
 ## 2026-11-24 · main
 Added a `sessions/` folder with a summary of the conversation that built this repo: goals, decisions, how the design changed, and next steps. It contains no personal data.
 - Files: `sessions/README.md`, `sessions/summary/2026-11-18_building-the-visual-dictionary.md`, `CHANGELOG.md`
